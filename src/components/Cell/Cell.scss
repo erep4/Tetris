@@ -1,0 +1,32 @@
+.cell {
+  width: clamp(16px, 4vw, 28px);
+  height:clamp(16px, 4vw, 28px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-sizing: border-box;
+  transition: background-color 0.05s ease;
+
+  &--0 {
+    background: #111827;
+  }
+  &--1 {
+    background: #22d3ee;
+  } // I
+  &--2 {
+    background: #facc15;
+  } // O
+  &--3 {
+    background: #a855f7;
+  } // T
+  &--4 {
+    background: #4ade80;
+  } // S
+  &--5 {
+    background: #f87171;
+  } // Z
+  &--6 {
+    background: #60a5fa;
+  } // J
+  &--7 {
+    background: #fb923c;
+  } // L
+}

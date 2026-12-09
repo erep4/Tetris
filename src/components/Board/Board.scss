@@ -1,0 +1,12 @@
+.board {
+    display: flex;
+    flex-direction: column;
+    background: #0b1220;
+    border: 2px solid #1f2937;
+    border-radius: 6px;
+    overflow: hidden;
+
+    &__row {
+        display: flex
+    }
+}
