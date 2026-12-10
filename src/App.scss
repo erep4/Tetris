@@ -1,0 +1,157 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  background: #030712;
+  color: #e5e7eb;
+}
+
+.app {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 32px;
+  min-height: 100vh;
+  padding: 40px 20px;
+
+  &__touch-controls {
+    display: none;
+    gap: 8px;
+    width: 100%;
+    max-width: 340px;
+    margin-top: 8px;
+
+    button {
+      flex: 1;
+      padding: 16px 0;
+      font-size: 22px;
+      background: #1f2937;
+      color: #e5e7eb;
+      border: 1px solid #374151;
+      border-radius: 8px;
+      cursor: pointer;
+      touch-action: manipulation;
+      user-select: none;
+
+      &:active {
+        background: #374151;
+      }
+    }
+
+    @media (max-width: 640px) {
+      display: flex;
+    }
+  }
+
+  &__game {
+    position: relative;
+  }
+
+  &__overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: rgba(3, 7, 18, 0.85);
+    border-radius: 6px;
+    gap: 16px;
+
+    h2 {
+      margin: 0;
+      font-size: 28px;
+    }
+
+    button {
+      padding: 10px 24px;
+      background: #22d3ee;
+      color: #030712;
+      border: none;
+      border-radius: 4px;
+      font-weight: 600;
+      cursor: pointer;
+      font-size: 16px;
+
+      &:hover {
+        background: #67e8f9;
+      }
+    }
+  }
+
+  &__hint {
+    color: #9ca3af;
+    margin: 0;
+  }
+
+  &__sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    min-width: 180px;
+  }
+
+  &__stats {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    background: #111827;
+    padding: 16px;
+    border-radius: 6px;
+    border: 1px solid #1f2937;
+  }
+
+  &__stat {
+    display: flex;
+    justify-content: space-between;
+    font-size: 15px;
+  }
+
+  &__stat-label {
+    color: #9ca3af;
+  }
+
+  &__stat-value {
+    font-weight: 600;
+    color: #22d3ee;
+  }
+
+  &__controls {
+    font-size: 13px;
+    color: #9ca3af;
+
+    p {
+      margin: 4px 0;
+    }
+  }
+
+  &__restart {
+    padding: 12px;
+    background: transparent;
+    color: #22d3ee;
+    border: 1px solid #22d3ee;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+
+    &:hover {
+      background: rgba(34, 211, 238, 0.1);
+    }
+  }
+
+  @media (max-width: 640px) {
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 12px;
+    gap: 20px;
+
+    &__sidebar {
+      width: 100%;
+      max-width: 340px;
+  }
+  }
+}
