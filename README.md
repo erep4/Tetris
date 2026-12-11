@@ -7,7 +7,7 @@ type safety, hand-written SCSS, and a readable git history.
 **[▶ Play live](https://erep4.github.io/Tetris/)**  
 **[📂 Source code](https://github.com/erep4/Tetris)**
 
-![Game screenshot](./screenshot.jpeg)
+![Game screenshot](./screenshot.jpg)
 
 ---
 
